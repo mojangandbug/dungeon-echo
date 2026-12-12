@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# PyInstaller 构建产物
+build/
+dist/
+
+# 游戏存档
+echo_save.dat
+
+# 临时目录
+.tmp/
